@@ -38,7 +38,7 @@
       <tr><td><b>Location</b></td><td>CA, Ontario, Ottawa</td></tr>
       <tr><td><b>Profession</b></td><td>Security Engineer & Full-Stack Developer</td></tr>
       <tr><td><b>Query From Me</b></td><td>Shell Scripting</td></tr>
-      <tr><td><b>Bold Profile</b></td><td><a href="https://bold.pro/my/emilio-hulbert-251210194711" target="_blank"> <i><b><u> View My Bold Profile</u></b></i></a></td></tr>
+      <tr><td><b>Bold Profile</b></td><td><a href="https://bold.pro/my/emilio-muriuki-cv" target="_blank"> <i><b><u> View My Bold Profile</u></b></i></a></td></tr>
     </table>
   </div>
 </div>
