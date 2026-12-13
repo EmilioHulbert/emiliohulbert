@@ -49,7 +49,7 @@
 
 ### Let's connect 🌐
 
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://www.instagram.com/instagram) [![Gmail](https://img.shields.io/badge/Gmail-%23D14836.svg?logo=Gmail&logoColor=white)](mailto:emiliohulbert2017@gmail.com) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/emilio-hulbert-0ba27a307) &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp;<strong><a href="https://emiliohulbert.github.io/">My Portfolio »</a></strong>
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://www.instagram.com/instagram) [![Gmail](https://img.shields.io/badge/Gmail-%23D14836.svg?logo=Gmail&logoColor=white)](mailto:aaren254@proton.me) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/emilio-hulbert-0ba27a307) &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp;<strong><a href="https://emiliohulbert.github.io/">My Portfolio »</a></strong>
 <br/>
 <br/>
 
@@ -62,7 +62,7 @@
 - 🌱 I’m currently learning **C & C++ Programming**
 - 👯 I’m looking to learn ideas,and experiment new things
 - 💬 Ask me about Shell Scripting
-- 📫 How to reach me **mailto:emiliohulbert2017@gmail.com**
+- 📫 How to reach me **mailto:aaren254@proton.me**
 
 <br/>
  -->
@@ -346,26 +346,32 @@
 <div style='display:flex; align-items:center; gap: 10px;' align='center'>
 
   <a href="https://academy.hackthebox.com/achievement/badge/d9da1f60-8293-11f0-9254-bea50ffe6cb4" target="_blank">
-    <img src="https://academy.hackthebox.com/storage/badges/academician.png" alt="HTB Introduction Badge" width="120px" />
+    <!-- <img src="https://static.hackthebox.com/academy/badges/academician.png" alt="HTB Introduction To Academy Badge" width="120px" /> -->
+    <img src="./resources/badges/academician.webp" alt="HTB Introduction To Academy Badge" width="120px" />
   </a>
   
   <a href="https://academy.hackthebox.com/achievement/badge/2bce3d23-f797-11f0-9254-bea50ffe6cb4" target="_blank">
-    <img src="https://academy.hackthebox.com/storage/badges/our-favorite-seabird.png" alt="Linux Fundamentals badge" width="120px" />
+    <!-- <img src="https://static.hackthebox.com/academy/badges/our-favorite-seabird.png" alt="Linux Fundamentals badge" width="120px" /> -->
+    <img src="./resources/badges/our-favorite-seabird.webp" alt="Linux Fundamentals badge" width="120px" />
   </a>
 <a href="https://academy.hackthebox.com/achievement/badge/cadea6b4-f78a-11f0-9254-bea50ffe6cb4" target="_blank">
-    <img src="https://academy.hackthebox.com/storage/badges/crawl-walk-run.png" alt="Windows fundamentals" width="120px" />
+    <!-- <img src="https://static.hackthebox.com/academy/badges/crawl-walk-run.png" alt="Windows fundamentals" width="120px" /> -->
+    <img src="./resources/badges/crawl-walk-run.webp" alt="Windows fundamentals" width="120px" />
   </a>
   
   <a href="https://www.credly.com/badges/c2edaee0-1a9a-484f-9b24-275dbf1e1446/public_url" target="_blank">
-    <img src="https://images.credly.com/size/110x110/images/af8c6b4e-fc31-47c4-8dcb-eb7a2065dc5b/I2CS__1_.png" alt="" width="120px" />
+    <!-- <img src="https://images.credly.com/size/110x110/images/af8c6b4e-fc31-47c4-8dcb-eb7a2065dc5b/I2CS__1_.png" alt="CISCO Introduction to cybersecurity" width="120px" /> -->
+    <img src="./resources/badges/I2CS__1_.png" alt="CISCO Introduction to cybersecurity" width="120px" />
   </a>
 
    <a href="https://www.credly.com/badges/d626fcb3-dc61-4bd7-b586-3089823e110a" target="_blank">
-    <img src="https://images.credly.com/size/340x340/images/fce226c2-0f13-4e17-b60c-24fa6ffd88cb/Intro2IoT.png" alt="HTB Introduction Badge" width="120px" />
+    <!-- <img src="https://images.credly.com/size/340x340/images/fce226c2-0f13-4e17-b60c-24fa6ffd88cb/Intro2IoT.png" alt="CISCO I IOT course" width="120px" /> -->
+    <img src="./resources/badges/Intro2IoT.png" alt="CISCO I IOT course" width="120px" />
   </a>
   
   <a href="https://academy.mobilehackinglab.com/admin/api/certificate_v2/661be95c60428f9d100f6ef2/user/68244a6f33c01dbbc50a30fd?lw_client=63942c32c9a203516ce07c09&access_token=" target="_blank">
-    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtez9JMShRt1eek1-F5wT3Wh-50px6l37V8w&s" alt="Linux Fundamentals badge" width="120px" />
+    <!-- <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtez9JMShRt1eek1-F5wT3Wh-50px6l37V8w&s" alt="Mobile Application Certificate badge" width="120px" /> -->
+    <img src="./resources/badges/mobile-application-certificate.png" alt="Mobile Application Certificate badge" width="120px" />
   </a>
 </div>
 
